@@ -1,5 +1,5 @@
 {
-  "name": "file-to-video-cli",
+  "name": "@chhetri123/file-to-video-cli",
   "version": "1.0.0",
   "description": "Convert perfectly any file into a video and decode it back, with support for Lossless and YouTube redundancy modes.",
   "main": "dist/index.js",
@@ -41,5 +41,13 @@
     "@types/node": "^25.3.0",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chhetri123/file-to-video-cli.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
   }
 }
