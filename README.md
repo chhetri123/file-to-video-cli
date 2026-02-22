@@ -1,8 +1,8 @@
 # File-to-Video-CLI
 
-**The Infinite Storage Glitch.**
+**A robust tool for archiving files as video.**
 
-Take advantage of free unlimited cloud video storage. Convert any file (PDF, ZIP, DOCX, binary, etc.) into a video format and save it on streaming platforms! This tool mathematically guarantees bit-perfect file reconstruction when you download the video back, successfully surviving harsh lossy video compression.
+Securely convert any file (PDF, ZIP, DOCX, binary, etc.) into a playable video format for cloud backup or data transfer. This tool employs advanced error correction to mathematically guarantee bit-perfect file reconstruction. Even when uploaded to platforms with harsh lossy video compression, your original data is safely preserved and easily retrievable.
 
 ## Why?
 
